@@ -1,0 +1,6 @@
+Hello! My email is user@example.com and firstname.lastname@company.co.uk.
+You can also call me at (123) 456-7890 or 123-456-1234 or 123.456.7890
+I bought a book for $19.99 and another one for $1,234.56.
+My credit card is 1234-5678-9012-3456 and 1234 5678 9012 3456.
+The meeting is at 2:30 PM and another at 14:30.
+#RegexRocks #LearningJS #example
