@@ -1,0 +1,6 @@
+Emails (2 found): user@example.com, firstname.lastname@company.co.uk
+Phones (3 found): (123) 456-7890, 123-456-1234, 123.456.7890
+Currencies (2 found): $19.99, $1,234.56
+Cards (2 found): 1234-5678-9012-3456, 1234 5678 9012 3456
+Time (2 found): 2:30 PM, 14:30
+Hashtags (3 found): #RegexRocks, #LearningJS, #example
