@@ -1,33 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/html">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Extractor</title>
-    <script src="Data_extraction.js"></script>
+    <script src="Data_extraction.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Data Extractor</h1>
-<h2>Extract data from anywhere</h2>
 
-<!--Create input field for user to enter Data Sample-->
-<label for="input-field">Enter Data:</label>
-<input type="text" id="input-field" placeholder="Enter your data here that you would like to extract from">
+ <main class="container">
+     <h1>Data Extractor</h1>
 
-<!--Create drop down menu for user to select what type of data to extract -->
-<label for="data-type"></label><select id="data-type">
-    <option value="email">Email</option>
-    <option value="phone">Phone</option>
-    <option value="currency">Currency</option>
-    <option value="Credit Card Number">Credit Card Number</option>
-    <option value="Time">Time</option>
-    <option value="Hashtags">Hashtags</option>
-</select>
+     <!--Create input field for user to enter Data Sample-->
+     <div>
+     <label for="input-field">Enter Data:</label>
+     <textarea id="input-field" rows="8" placeholder="Paste data here..."></textarea>
+     </div>
 
-<button id="extractData()">Extract</button>
+<!--Create drop down menu for user to select data type to extract -->
+     <div>
+     <label for="data-type">Select data type to extract</label>
+     <select id="data-type">
+         <option value="Email">Email</option>
+         <option value="Phone">Phone Number</option>
+         <option value="Currency">Currency($)</option>
+         <option value="Card">Credit Card Number</option>
+         <option value="Time">Time</option>
+         <option value="Hashtags">Hashtags</option>
+         <option value="all">All</option>
+     </select>
+     </div>
 
-<div id="extracted-data"></div>
+     <!-- Button for user to extract chosen data -->
+     <button id="extract-btn" type="button">Extract</button>
 
+     <section id="extracted-data" aria-live="polite" ></section>
+ </main>
 </body>
 </html>
