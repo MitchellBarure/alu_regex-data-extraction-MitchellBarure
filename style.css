@@ -17,7 +17,7 @@ h1 {
     color: #222;
 }
 
-/* 4.Style content in container */
+/* 3.Style content in container */
 .container div{
     max-width: 500px;
     width: 100%;
@@ -28,8 +28,15 @@ h1 {
     align-items: center;
 }
 
+/* 4.Style Labels */
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: center;
+    width: 100%;
+}
 
-/* Style User input box */
+/* 5. Style User input box */
 #input-field {
     width: 100%;
     max-width: 400px;
@@ -40,15 +47,7 @@ h1 {
     resize: vertical;
 }
 
-/* Labels */
-label {
-    font-weight: bold;
-    margin-bottom: 8px;
-    text-align: center;
-    width: 100%;
-}
-
-/* "Extract" Button Style*/
+/* 6."Extract" Button Style*/
 button {
     background: rebeccapurple;
     color: white;
