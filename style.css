@@ -3,7 +3,7 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     background-color: #f9f9f9;
-    color: #333;
+    color: black;
     padding: 10px;
     position: relative;
     display: flex;
@@ -50,7 +50,7 @@ label {
 
 /* "Extract" Button Style*/
 button {
-    background: #0066cc;
+    background: rebeccapurple;
     color: white;
     padding: 10px 15px;
     border: none;
@@ -63,7 +63,7 @@ button {
 }
 
 button:hover {
-    background: #005bb5;
+    background: rebeccapurple;
 }
 
 /* Results container */
@@ -83,7 +83,7 @@ button:hover {
 #extracted-data h3 {
     margin: 10px 0 5px;
     font-size: 1.1rem;
-    color: #0066cc;
+    color: rebeccapurple;
     border-bottom: 1px solid #eee;
     padding-bottom: 3px;
 }

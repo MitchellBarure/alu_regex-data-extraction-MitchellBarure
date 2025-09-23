@@ -27,14 +27,16 @@ alu_regex-data-extraction-MitchellBarure/
 
 ## How to run the project:
 
-* You will need: Node.js >=16, a text editor (e.g, VSCode) and Git
+* You will need: a text editor (e.g, VSCode), Web Browser and Git
 * Clone the repository (alu_regex-data-extraction-MitchellBarure/ ) using your text editor
 * Navigate to the project directory and run the html file (Index.html)
 * Enter the data in the text box and select the data type you wish to extract from the data
 * Click the "extract" button to see the matches identified in the data
 
 ## Output Demonstration
-![Screenshot of Data Extractor](images/OutputDemo.png)
+![Screenshot of Data Extractor](images/OutputDemo.png) This screenshot demonstrates a valid input with the corresponding data matches.
+![Screenshot of Data Extractor](images/NoInput_Demo.png) This screenshot demonstrates a scenario where a user does not enter any data to extra information from. The user is prompted to enter some data in order for the Data Extractor to work.
+![Screenshot of Data Extractor](images/NoMatches_Demo.png) This Screenshot demonstrates a scenario where there are no matches found in the data sample provided.
 
 
 
