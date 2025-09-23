@@ -34,9 +34,9 @@ alu_regex-data-extraction-MitchellBarure/
 * Click the "extract" button to see the matches identified in the data
 
 ## Output Demonstration
-![Screenshot of Data Extractor](images/OutputDemo.png) This screenshot demonstrates a valid input with the corresponding data matches.
-![Screenshot of Data Extractor](images/NoInput_Demo.png) This screenshot demonstrates a scenario where a user does not enter any data to extra information from. The user is prompted to enter some data in order for the Data Extractor to work.
-![Screenshot of Data Extractor](images/NoMatches_Demo.png) This Screenshot demonstrates a scenario where there are no matches found in the data sample provided.
+![Screenshot of Data Extractor](images/OutputDemo.png) The screenshot above demonstrates a valid input with the corresponding data matches.
+![Screenshot of Data Extractor](images/NoInput_Demo.png) The screenshot above demonstrates a scenario where a user does not enter any data to extract information from. The user is prompted to enter some data in order for the Data Extractor to work.
+![Screenshot of Data Extractor](images/NoMatches_Demo.png) The Screenshot above demonstrates a scenario where there are no matches found in the data sample provided.
 
 
 
