@@ -25,11 +25,11 @@ function extractData() {
 
     const type = document.getElementById('data-type').value;
 
-    // Function to run regex pattern and return matches
+    // Function to run regex pattern and return the matches
     function findMatches(pattern) {
         if (pattern && typeof pattern.lastIndex === 'number') pattern.lastIndex = 0;
         const raw = input.match(pattern) || [];
-        // Remove Duplicates
+        // Remove Duplicates in matches
         const seen = new Set();
         const unique = [];
         raw.forEach(m => {
